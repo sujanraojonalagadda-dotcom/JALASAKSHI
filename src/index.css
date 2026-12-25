@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  /* 1. Primary Colours */
+  --color-deep-forest: #244b3c;
+  --color-dark-forest: #17392f;
+  --color-muted-sage: #a7b9a5;
+
+  /* 2. Background Colours */
+  --color-warm-off-white: #f7f6f0;
+  --color-pure-white: #ffffff;
+  --color-soft-grey: #e7e9e4;
+
+  /* 3. Accent Colours */
+  --color-water-blue: #8cbcc4;
+  --color-pale-sage: #e9efe7;
+
+  /* 4. Text Colours */
+  --color-text-primary: #25332d;
+  --color-text-secondary: #66736b;
+  --color-text-muted: #929b94;
+  --color-text-white: #ffffff;
+
+  /* 5. Status Colours */
+  --color-status-success: #2f855a;
+  --color-status-warning: #d69e36;
+  --color-status-error: #c65353;
+  --color-status-info: #4387a8;
+  --color-status-pending: #8a9290;
+}
+
+@theme {
+  /* Semantic brand & surface tokens mapped directly to CSS variables */
+  --color-forest: var(--color-deep-forest);
+  --color-forest-dark: var(--color-dark-forest);
+  --color-sage: var(--color-muted-sage);
+  --color-sage-pale: var(--color-pale-sage);
+
+  --color-canvas: var(--color-warm-off-white);
+  --color-surface: var(--color-pure-white);
+  --color-border-soft: var(--color-soft-grey);
+
+  --color-water: var(--color-water-blue);
+
+  --color-ink: var(--color-text-primary);
+  --color-ink-secondary: var(--color-text-secondary);
+  --color-ink-muted: var(--color-text-muted);
+  --color-ink-white: var(--color-text-white);
+
+  --color-success: var(--color-status-success);
+  --color-warning: var(--color-status-warning);
+  --color-error: var(--color-status-error);
+  --color-info: var(--color-status-info);
+  --color-pending: var(--color-status-pending);
+
+  --font-display: "Manrope", "Noto Sans Telugu", system-ui, -apple-system, sans-serif;
+  --font-sans: "Public Sans", "Noto Sans Telugu", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-warm-off-white);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-warm-off-white);
+    color: var(--color-text-primary);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "JALASAKHI",
+  "description": "Rural Water Complaint & Management System for Praturu Gram Panchayat, Andhra Pradesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
